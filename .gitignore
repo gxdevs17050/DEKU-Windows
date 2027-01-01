@@ -1,0 +1,12 @@
+DEKU.exe
+*.pdb
+*.log
+DEKU-check-*/
+__pycache__/
+.venv/
+*.gguf
+*.part
+routines.json
+.vs/
+bin/
+obj/

@@ -1,0 +1,6 @@
+DEKU 1.2 quick start
+Keep one copy of the app open. Ctrl+Alt+Space starts speech input from another app.
+Try “Open calculator”, “Search documents for essays” or “Search YouTube for Python”.
+Use “Teach study mode = open notepad then set a timer for 25 minutes”.
+Choose Save routine, then ask “Run study mode”. Review the steps and choose Run.
+To remove it, type “Forget study mode” and confirm. Names and steps live on your computer.
