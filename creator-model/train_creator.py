@@ -22,7 +22,7 @@ for line in Path('corpus.txt').read_text(encoding='utf8').splitlines():
      s=re.sub(r'^(?:Could|Can|Would) you ',rr.choice(['Could you ','Can you ','Would you ','Could you please ']),s)
     if 'share' in s:s=s.replace('share',rr.choice(['share','send','send over']))
     if n%3==0:s=s.replace('the timeline','the schedule').replace('target dates','dates').replace('the deliverables','the content requirements').replace('budget range','budget').replace('first draft','initial draft').replace('amount','fee')
-    prefix=rr.choice(['Hi! ','Hey! ','Hello! ']) if n%2 else ''
+    prefix=rr.choice(['Hi! ','Hey! ','Hello! ','Hi there! ']) if n%2 else ''
    else:
     if n%3==0:s=s.replace('Kya aap ','Aap ').replace('kar sakte hain','kar denge').replace('bata denge','bata sakte hain').replace('bhej sakte hain','share kar sakte hain')
     prefix=rr.choice(['Hi! ','Hey! ','Hello! ']) if n%2 else ''
